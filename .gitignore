@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# Models are downloaded, never committed. Neither is anyone's data.
+*.onnx
+*.part
+*.db
+*.db-*
+.env
